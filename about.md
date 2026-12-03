@@ -13,7 +13,8 @@ permalink: /about/
 
 Mayank Kulkarni is a Bangalore-based SEO automation builder. He founded Rank Rebels, is building LocalSEOAgent.ai, and works on one idea: automating SEO for the AI era.
 
-- Mayank Kulkarni is the founder of Rank Rebels.
+- Mayank Kulkarni is the founder of <a href="https://rank-rebels.com/about/">Rank Rebels</a>.
+- Mayank Kulkarni founded Rank Rebels, a white-label local SEO agency, in June 2021.
 - Mayank Kulkarni is building LocalSEOAgent.ai.
 - Mayank Kulkarni is based in Bangalore, India.
 
