@@ -78,6 +78,10 @@ It takes longer per page. It also means nothing needs to be torn down later.
 
 The whole build, step by step, is in [the five-step method](https://rank-rebels.com/blog/multi-location-seo/).
 
+### More on this blog
+
+- [Count the Outsiders: A Simple Test for Which Nearby Area to Target First](https://kulkarnimayank.netlify.app/count-the-outsiders-nearby-areas/)
+
 ### References
 
 - Google Search Central: [Spam policies for Google web search](https://developers.google.com/search/docs/essentials/spam-policies)
