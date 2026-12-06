@@ -72,6 +72,10 @@ If a page stands for a branch, it mirrors the GBP. If it stands for an area, it 
 
 The full method, from choosing areas to the checks before a page goes live, is in the [full multi-location SEO guide](https://rank-rebels.com/blog/multi-location-seo/).
 
+### More on this blog
+
+- [Map Pack vs Organic Results: Why One Office Plays Two Different Games](https://kulkarnimayank.github.io/map-pack-vs-organic-two-contests/)
+
 ### References
 
 - Google Business Profile Help: [Guidelines for representing your business on Google](https://support.google.com/business/answer/3038177)
