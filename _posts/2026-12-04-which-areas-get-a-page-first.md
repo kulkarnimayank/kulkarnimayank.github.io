@@ -72,6 +72,10 @@ Build the top of the list. Measure where each page sits. Then work down.
 
 The rest of the build, from planning each page to the checks before it goes live, is in the guide: https://rank-rebels.com/blog/multi-location-seo/
 
+### More on this blog
+
+- [Why Your Google Maps Ranking Fades a Few Towns From Your Office](https://kulkarnimayank.pages.dev/why-maps-ranking-fades-with-distance/)
+
 ### References
 
 - Google Business Profile Help: [Tips to improve your local ranking on Google](https://support.google.com/business/answer/7091)
