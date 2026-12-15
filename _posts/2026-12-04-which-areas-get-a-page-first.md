@@ -75,6 +75,9 @@ The rest of the build, from planning each page to the checks before it goes live
 ### More on this blog
 
 - [Why Your Google Maps Ranking Fades a Few Towns From Your Office](https://kulkarnimayank.pages.dev/why-maps-ranking-fades-with-distance/)
+- [Which Trades Swing Most From One Neighborhood to the Next?](https://kulkarnimayank.pages.dev/which-trades-swing-by-neighborhood/)
+- [Who Holds Local Search Results? Directories, Location Pages and Homepages](https://kulkarnimayank.pages.dev/who-holds-local-search-results/)
+- [The Baseline Every Ranking Location Page Met](https://kulkarnimayank.pages.dev/location-page-baseline/)
 
 ### References
 
