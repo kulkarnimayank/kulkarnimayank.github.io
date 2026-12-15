@@ -75,6 +75,12 @@ The full method, from choosing areas to the checks before a page goes live, is i
 ### More on this blog
 
 - [Map Pack vs Organic Results: Why One Office Plays Two Different Games](https://kulkarnimayank.github.io/map-pack-vs-organic-two-contests/)
+- [Hyper Local SEO vs Local SEO: Same Goal, a Much Smaller Map](https://kulkarnimayank.github.io/hyper-local-seo-vs-local-seo/)
+- [Are Location Pages Still Worth It? When a Page Earns Its Place](https://kulkarnimayank.github.io/are-location-pages-worth-it/)
+- [GBP Location Page vs Area Served Page: What Eight Ranking Examples Show](https://kulkarnimayank.github.io/gbp-location-page-vs-area-served-page/)
+- [Google's Doorway Rule, Clause by Clause: From the 2015 Update to Today](https://kulkarnimayank.github.io/google-doorway-rule-clause-by-clause/)
+- [Can One Client Run Two GBPs? What Makes a Location Count](https://kulkarnimayank.github.io/can-one-client-run-two-gbps/)
+- [Franchise SEO vs Local SEO: The Same Work, Split Between Two Owners](https://kulkarnimayank.github.io/franchise-seo-vs-local-seo/)
 
 ### References
 
